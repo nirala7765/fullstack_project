@@ -10,3 +10,20 @@
 .yarnclean
 .yarn-integrity
 .yarn-metadata.json
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+.crash
+*.tfvars
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Node.js
+node_modules/
+
+# Logs
+*.log
